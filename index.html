@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Shibuya Crossing Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="title">
+        <div class="h1">Shibuya Crossing Runner</div>
+        <div class="sub">8-bit Frogger-ish prototype (web + keyboard + touch)</div>
+      </div>
+
+      <div class="hud">
+        <div class="chip"><span>Lives</span> <b id="lives">3</b></div>
+        <div class="chip"><span>Level</span> <b id="level">1</b></div>
+        <div class="chip"><span>Score</span> <b id="score">0</b></div>
+        <div class="chip"><span>Time</span> <b id="time">60</b></div>
+        <button id="restart" class="btn">Restart</button>
+      </div>
+    </header>
+
+    <main class="stage">
+      <canvas id="game" width="480" height="640" aria-label="Game canvas"></canvas>
+
+      <div class="controls">
+        <div class="help">
+          <div><b>Keyboard:</b> Arrow keys / WASD</div>
+          <div><b>Touch:</b> D-pad or swipe anywhere on the canvas</div>
+        </div>
+
+        <div class="dpad" aria-label="D-pad controls">
+          <button class="d up" data-dir="up">▲</button>
+          <div class="mid">
+            <button class="d left" data-dir="left">◀</button>
+            <button class="d down" data-dir="down">▼</button>
+            <button class="d right" data-dir="right">▶</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      Tip: This is intentionally simple. Once MVP works, we’ll add sprites, sfx, and difficulty scaling.
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
